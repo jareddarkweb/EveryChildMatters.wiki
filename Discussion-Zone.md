@@ -14,6 +14,6 @@ Thank you ! Jared Douville of Calgary Alberta Canada.
 
  ![](http://everychildmatters1.wikidot.com/local--files/home:home/groundradar.png)
 
-http://everychildmatters1.wikidot.com/local--files/home:home/q
+![](http://everychildmatters1.wikidot.com/local--files/home:home/q)
 
-http://everychildmatters1.wikidot.com/local--files/home:home/groundradar.png
+![](http://everychildmatters1.wikidot.com/local--files/home:home/groundradar.png)
